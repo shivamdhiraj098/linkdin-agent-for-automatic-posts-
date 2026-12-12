@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-12T19:44:43.469Z",
+    "dryRun": false,
+    "pillarId": "weekly-social-recap",
+    "pillarLabel": "Weekly Social Media Update",
+    "trend": {
+      "title": "Sorry, Google: Gen Z is searching for Christmas gifts on TikTok this year",
+      "url": "https://www.tubefilter.com/2026/12/11/report-gen-z-holiday-shopping-tiktok-google/",
+      "source": "tubefilter.com",
+      "angle": "TikTok is beating Google Search for Gen Z holiday shopping, and social media managers need to optimize their short-form content for search discovery."
+    },
+    "content": {
+      "linkedinPost": "TikTok just beat Google Search for Gen Z holiday shopping, proving social video is now where discovery happens.\n\nHere are 3 major social media updates you need to know this week:\n→ TikTok holiday search: A new report shows young users are skipping Google and typing gift queries directly into TikTok.\n→ LinkedIn events: You can now upload alternative event footage after a live stream ends without losing your engagement data.\n→ Meta Muse updates: Small businesses can now connect tools like HubSpot and Hootsuite to run tasks directly through AI agents.\n\nTry this on Monday morning:\n→ Update your Instagram Reel captions with clear keywords so your brand shows up when people search for your niche.\n\nSocialMedia Growth",
+      "xPost": "TikTok just beat Google Search for Gen Z holiday shopping. Stop relying only on SEO and start putting clear keywords in your Reels and TikTok captions so users find your brand organically.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=TikTok%20just%20beat%20Google%20Search%20for%20Gen%20Z%20holiday%20shopping.%20Stop%20relying%20only%20on%20SEO%20and%20start%20putting%20clear%20keywords%20in%20your%20Reels%20and%20TikTok%20captions%20so%20users%20find%20your%20brand%20organically.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-12T03:59:50.892Z",
     "dryRun": false,
     "pillarId": "organic-growth-positioning",
