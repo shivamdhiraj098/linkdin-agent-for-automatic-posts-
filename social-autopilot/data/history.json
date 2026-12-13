@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-13T03:59:41.568Z",
+    "dryRun": false,
+    "pillarId": "weekly-social-recap",
+    "pillarLabel": "Weekly Social Media Update",
+    "trend": {
+      "title": "LinkedIn adds more event management tools",
+      "url": "https://www.socialmediatoday.com/news/linkedin-adds-more-event-management-tools/877037/",
+      "source": "socialmediatoday.com",
+      "angle": "LinkedIn's new event tool updates and alternative footage feature."
+    },
+    "content": {
+      "linkedinPost": "LinkedIn just added a massive feature for event organizers that you need to know about.\n\nHere are 3 quick social media updates from this week:\n\n1. LinkedIn now lets you upload alternative event footage after a live stream ends without losing your engagement data.\n2. Meta added seven new business connectors like HubSpot and Hootsuite to its Muse AI tool for small businesses.\n3. Little Caesars expanded its NFL sponsorship to a global platform for international games.\n\nTry this on Monday morning:\n→ Test LinkedIn's new custom registration forms on your next virtual event to capture better attendee details.",
+      "xPost": "LinkedIn now lets you upload alternative event footage after a live stream ends without losing engagement data. A quick win for event organizers.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=LinkedIn%20now%20lets%20you%20upload%20alternative%20event%20footage%20after%20a%20live%20stream%20ends%20without%20losing%20engagement%20data.%20A%20quick%20win%20for%20event%20organizers.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-12T19:44:43.469Z",
     "dryRun": false,
     "pillarId": "weekly-social-recap",
