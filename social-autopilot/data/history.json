@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-13T19:12:01.673Z",
+    "dryRun": false,
+    "pillarId": "big-brand-ig-campaign",
+    "pillarLabel": "Big Brand Instagram Campaign",
+    "trend": {
+      "title": "Instagram releases second India microdrama, ‘Museum of Ordinary Things’, under Anyway campaign - Buzzincontent",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQczJFaEEyNGVRUlFKWWpXU2o4aUF0bXhhckY3dl95SURRQWhvbGJwYUlabGNmalRTY0cyNFNBQkcwQndMcEp0cC1QRjJXMkJrV3FvNFdzVmo4QzB6REtxT3BvS2JjTGhzTDBHMFZsc1lQREZ2VndtMS1lS2dzUjR5NU1Ucl9WSFg4MnFPUWxPSU5MN2huUXVwWVB1dml3aXVqc3dSU2dtOWxHWlF0X2VkaTRCQlMyRHFFTG91YnZWbUpra0NONHBaN0lSb3VEd0HSAc8BQVVfeXFMUHMyRWhBMjRlUVJRSllqV1NqOGlBdG14YXJGN3ZfeUlEUUFob2xicGFJWmxjZmpUU2NHMjRTQUJHMEJ3THBKdHAtUEYyVzJCa1dxbzRXc1ZqOEMwekRLcU9wb0tiY0xoc0wwRzBWbHNZUERGdlZ3bTEtZUtnc1I0eTVNVH…",
+      "source": "Google News (Instagram brand campaign India)",
+      "angle": "Instagram is proving that storytelling through micro-dramas is the best way to keep viewers watching and engaging with brand content."
+    },
+    "content": {
+      "linkedinPost": "Instagram is crushing the boring ad format by launching the 'Museum of Ordinary Things' as part of its 'Anyway' campaign in India.\n\nInstead of a traditional sales pitch, they released a micro-drama series. It treats small, everyday objects like precious museum pieces.\n\nThis works for three reasons:\n→ It uses humor to make ordinary life feel special.\n→ The short, episodic format keeps people waiting for the next part.\n→ It feels like native content rather than a polished commercial.\n\nSmall businesses can copy this today:\n→ Pick one boring product or service you sell.\n→ Film a 30-second 'mockumentary' video treating it like a historical artifact or a high-stakes item.\n→ Add a dry, funny voiceover to elevate the absurdity.\n\nStop trying to sell in every frame and start entertaining your audience instead.",
+      "xPost": "Instagram is winning with its 'Museum of Ordinary Things' campaign. Instead of ads, they use micro-dramas to make the mundane feel special. Small brands: stop selling and start making 'mockumentary' style videos about your products to drive real engagement.",
+      "modelUsed": "gemini-3.1-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Instagram%20is%20winning%20with%20its%20'Museum%20of%20Ordinary%20Things'%20campaign.%20Instead%20of%20ads%2C%20they%20use%20micro-dramas%20to%20make%20the%20mundane%20feel%20special.%20Small%20brands%3A%20stop%20selling%20and%20start%20making%20'mockumentary'%20style%20videos%20about%20your%20products%20to%20drive%20real%20engagement.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-13T03:59:41.568Z",
     "dryRun": false,
     "pillarId": "weekly-social-recap",
