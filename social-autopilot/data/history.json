@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-14T03:59:37.571Z",
+    "dryRun": false,
+    "pillarId": "big-brand-ig-campaign",
+    "pillarLabel": "Big Brand Instagram Campaign",
+    "trend": {
+      "title": "Campaign Trail: Dunkin’ brings funky flavor to at-home coffee category",
+      "url": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/",
+      "source": "marketingdive.com",
+      "angle": "How Dunkin' used visual cravings instead of boring product shots to stop the scroll on video feeds."
+    },
+    "content": {
+      "linkedinPost": "Dunkin' stopped filming boring coffee beans and built mugs out of candy instead.\n\nIn their new \"Coffee You Wanna Eat\" campaign, Dunkin' turned flavors like caramel nut fudge and French vanilla into edible cups made of ice cream and baked sweets.\n\nThey placed each dessert cup in bright, colorful rooms with catchy funk music instead of shooting plain kitchen counters.\n\nHere is why this format works so well for social reach:\n→ Visual hooks beat product lectures: Showing a mug sculpted from chocolate stops thumbs way faster than someone explaining a coffee roast.\n→ Cravings drive DM shares: Showing coffee as an edible dessert makes people instantly tag friends or save the clip.\n→ Sound-first pacing: Pairing weird, satisfying visuals with upbeat music keeps watch time high in the first 3 seconds.\n\nHow a small brand can copy this on a small budget:\n\nStop filming your product sitting on a plain desk. Film the raw ingredients, textures, or the exact feeling your product gives within the first 2 seconds of your Reel.\n\nSell the craving, not the package.",
+      "xPost": "Dunkin' stopped filming boring coffee beans and built mugs out of candy and ice cream instead.\n\nTo win on Reels, stop showing your product on a plain desk. Film the raw ingredients and textures in the first 2 seconds.\n\nSell the craving, not the package.",
+      "modelUsed": "gemini-3.8-flash"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Dunkin'%20stopped%20filming%20boring%20coffee%20beans%20and%20built%20mugs%20out%20of%20candy%20and%20ice%20cream%20instead.%0A%0ATo%20win%20on%20Reels%2C%20stop%20showing%20your%20product%20on%20a%20plain%20desk.%20Film%20the%20raw%20ingredients%20and%20textures%20in%20the%20first%202%20seconds.%0A%0ASell%20the%20craving%2C%20not%20the%20package.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-13T19:12:01.673Z",
     "dryRun": false,
     "pillarId": "big-brand-ig-campaign",
