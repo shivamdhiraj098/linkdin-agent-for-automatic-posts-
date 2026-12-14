@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-14T21:01:14.173Z",
+    "dryRun": false,
+    "pillarId": "unconventional-brand-growth",
+    "pillarLabel": "Unconventional Brand Growth",
+    "trend": {
+      "title": "2026 is closing on a new absurd Instagram trend. Welcome to pordland, vorpfield, sicnorpia - ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRndIWlBWaENTV2NYczR5T3R6eTV3NEc0WkZ5SjdvVG1EbFJwUnhvRUlPd3Q2c3dmSHcyVXZ1TUc4RmNnNFRBMmd3ZUY5VVFQZng0Y3dYR053bGpuWS15YXQ3NnJhcXdoY0JnV2gxSnNUQUY3ZlFUMlJZVEtGblZ1WGtYbmhUcU1aTVlHSFotLTFHdEdJ0gGaAUFVX3lxTE1TUFp4NllKdDRHTDRCLUlXcTc3aGFid3ZSVmRNdllTdnk3N19USGY5bGZubkRZSUJuOEcyZm9vWG55cXJSNVB0dkwtems3YUlXbFdiV0JpQzdvOGlkaW0yQ21XUWlsS2YzMkxkYmVwaVN6dHRIWmx4aG5LX0kyaHJOVTlObldrWjdSdzc4RlJMazZ2a2xST0tKWUE?oc=5",
+      "source": "Google News (viral Instagram reel meme trend )",
+      "angle": "Explaining how brands can use the current wave of 'absurd' internet humor to build organic reach."
+    },
+    "content": {
+      "linkedinPost": "Instagram is seeing a weird surge in absurd, nonsensical trends like Pordland and Sicnorpia.\n\nBig brands usually ignore these because they don't look professional.\n\nBut this is exactly why these trends work so well:\n→ They feel like inside jokes between friends, not ads.\n→ People share them because they are confusing and funny.\n→ They cut through the noise of perfect, high-production content.\n\nInstead of trying to be perfect, try being a little bit weird.\n\nIf you run a business page, you don't need a massive budget to go viral. You just need to stop taking your brand so seriously and start paying attention to what people are actually laughing about in their DMs.\n\nJump on the weirdness while it is still fresh.",
+      "xPost": "Instagram is flooded with absurd trends like Pordland and Sicnorpia. Brands think they are too weird to use, but that is exactly why they work. Stop being perfect and start being weird. That is how you get people to share your content.",
+      "modelUsed": "gemini-3.1-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Instagram%20is%20flooded%20with%20absurd%20trends%20like%20Pordland%20and%20Sicnorpia.%20Brands%20think%20they%20are%20too%20weird%20to%20use%2C%20but%20that%20is%20exactly%20why%20they%20work.%20Stop%20being%20perfect%20and%20start%20being%20weird.%20That%20is%20how%20you%20get%20people%20to%20share%20your%20content.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-14T03:59:37.571Z",
     "dryRun": false,
     "pillarId": "big-brand-ig-campaign",
