@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-15T03:59:41.774Z",
+    "dryRun": false,
+    "pillarId": "unconventional-brand-growth",
+    "pillarLabel": "Unconventional Brand Growth",
+    "trend": {
+      "title": "Instagram launches real-time microdrama celebrating creative connections - Campaign India",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNmQxT0V5aXlTRjFLMVN4SWZhSXVHUW5hU3R5bTY3MHdGZjI0VUVOYl95QVVEaDJ1elpqV0RoM0Zra2ZpekJKT01CbTNPbnZXcXlCLXR2RFpPdkVhQmhnU2trbzVhbi1uTkdhY2J5RkNRTU9TdXhVa1B5Z2tDZlpZR3pGN3RvVXh5V2ZVcl9lTTMwckRiQ0ZfQjR1SFJuS0FzalJJOUFpc2R6aHZVcFFUM1NTdWczSS1BMlRQT3ZXMVBRdk5lYmhTOGwyZ2t5NV84NEE?oc=5",
+      "source": "Google News (Instagram brand campaign India)",
+      "angle": "How Instagram's real-time microdrama campaign connects brands with audiences through native storytelling."
+    },
+    "content": {
+      "linkedinPost": "Instagram launched a real-time microdrama campaign in India to celebrate creative connections through native short-video storytelling.\n\nInstead of running traditional banner ads, they turned episodic content into a community experience:\n→ Using vertical video formats that look like creator content\n→ Telling short serialized stories that keep users swiping back\n→ Building emotional links through everyday relatable situations\n\nHere is how 3 business pages can use this mini-series format on Instagram Reels:\n→ Service agency: A 3-part daily story showing how a client fixed one major booking mistake\n→ Local store: A serialized look at how one customer tracked down a rare item\n→ D2C brand: A daily mini-episode following an order from packing table to front door\n\nStop posting random ads that get skipped. Build short serialized stories that people actively look for tomorrow.",
+      "xPost": "Instagram launched a real-time microdrama campaign in India to drive creative connections using native short-video storytelling. Stop posting random ads and start building 3-part mini-series that keep users coming back for more.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Instagram%20launched%20a%20real-time%20microdrama%20campaign%20in%20India%20to%20drive%20creative%20connections%20using%20native%20short-video%20storytelling.%20Stop%20posting%20random%20ads%20and%20start%20building%203-part%20mini-series%20that%20keep%20users%20coming%20back%20for%20more.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-14T21:01:14.173Z",
     "dryRun": false,
     "pillarId": "unconventional-brand-growth",
