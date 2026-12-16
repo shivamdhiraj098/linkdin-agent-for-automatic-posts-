@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-16T03:59:17.253Z",
+    "dryRun": false,
+    "pillarId": "trending-reels-formats",
+    "pillarLabel": "Trending Reels / Shorts Formats",
+    "trend": {
+      "title": "21 Short Video Ideas That Actually Get Views (2026) - Metricool",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zWWlPT01PdlFTbkZjTGVzX2VwVGNqd0dILWpiMWpCREFfUFV2YURoMDFRVDhOQ0JKR2swNzVsNVprbXYwTXZfYk5rOWdmcXZ1bmc?oc=5",
+      "source": "Google News (Instagram Reels trending format )",
+      "angle": "Metricool's 2026 short video insights show how businesses can use proven short-form video hooks and structures to drive real views on Instagram and YouTube."
+    },
+    "content": {
+      "linkedinPost": "Metricool just dropped its new 2026 data on short video ideas that actually get views on Instagram and YouTube.\n\nMost business pages post random clips and wonder why views stay flat at 200.\n\nHere is a simple short-form video format to try this week:\n→ A quick text hook in the first 3 seconds\n→ A relatable problem your customers face daily\n→ A fast product or service fix at the end\n\nStop guessing what to post and use formats people already love watching.",
+      "xPost": "Metricool shared fresh data on short video ideas that actually get views on Instagram and YouTube. Stop posting random clips. Use a fast 3-second text hook, show a daily customer problem, and reveal a quick fix.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Metricool%20shared%20fresh%20data%20on%20short%20video%20ideas%20that%20actually%20get%20views%20on%20Instagram%20and%20YouTube.%20Stop%20posting%20random%20clips.%20Use%20a%20fast%203-second%20text%20hook%2C%20show%20a%20daily%20customer%20problem%2C%20and%20reveal%20a%20quick%20fix.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-16T00:28:22.526Z",
     "dryRun": false,
     "pillarId": "trending-reels-formats",
