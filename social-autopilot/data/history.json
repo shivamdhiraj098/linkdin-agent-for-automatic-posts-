@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-16T00:28:22.526Z",
+    "dryRun": false,
+    "pillarId": "trending-reels-formats",
+    "pillarLabel": "Trending Reels / Shorts Formats",
+    "trend": {
+      "title": "YouTube adds video channel banners to help creators “highlight their best moments”",
+      "url": "https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/",
+      "source": "tubefilter.com",
+      "angle": "YouTube is making channel pages more engaging by allowing creators to use dynamic video banners instead of static images."
+    },
+    "content": {
+      "linkedinPost": "YouTube just changed how channel pages look by introducing dynamic video banners.\n\nMost channels use a static image at the top of their page. Now, creators can upload a 6-second video loop that plays automatically on both mobile and desktop. This is a massive upgrade for your channel positioning.\n\nInstead of a boring header, you can now:\n→ Show a highlight reel of your best content.\n→ Give viewers a quick teaser of your brand's vibe.\n→ Clearly explain what your channel is about in seconds.\n\nIf you run a business page on YouTube, stop using static banners today. Pick one of your best-performing videos, clip the most exciting 6-second moment, and set it as your new dynamic banner.\n\nFirst impressions now happen in motion.",
+      "xPost": "YouTube now lets you replace static channel banners with 6-second looping videos. It is the perfect way to show your brand's vibe instantly. Stop using static images and start using motion to grab attention. Your channel page just got a major upgrade.",
+      "modelUsed": "gemini-3.1-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=YouTube%20now%20lets%20you%20replace%20static%20channel%20banners%20with%206-second%20looping%20videos.%20It%20is%20the%20perfect%20way%20to%20show%20your%20brand's%20vibe%20instantly.%20Stop%20using%20static%20images%20and%20start%20using%20motion%20to%20grab%20attention.%20Your%20channel%20page%20just%20got%20a%20major%20upgrade.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-15T03:59:41.774Z",
     "dryRun": false,
     "pillarId": "unconventional-brand-growth",
