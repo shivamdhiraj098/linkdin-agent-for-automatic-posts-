@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-17T03:59:38.156Z",
+    "dryRun": false,
+    "pillarId": "non-business-inspo",
+    "pillarLabel": "Steal From Non-Business Content",
+    "trend": {
+      "title": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
+      "url": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/",
+      "source": "marketingdive.com",
+      "angle": "How Mercedes-Benz and Coke collaborated for a holiday nostalgic campaign by pairing Santa with an EV."
+    },
+    "content": {
+      "linkedinPost": "Mercedes-Benz and Coke just teamed up for a holiday ad campaign, blending an old-school Santa story with their new electric car.\n\nMost business pages only copy other business pages. That is why their Reels feel boring.\n\nWhen non-business brands mix nostalgia with modern products, normal people actually watch and share it.\n\nHere are 3 concrete Reel ideas you can steal from this format today:\n→ Café: Show your oldest recipe made with brand-new equipment in 5 seconds.\n→ Agency: Compare how work was done in 2010 versus the AI tools you use today.\n→ Personal brand: Recreate your very first piece of content using top-tier current gear.\n\nStop staring at competitor pages. Watch what normal creators share in culture and adapt the format.",
+      "xPost": "Mercedes-Benz and Coke teamed up to mix vintage Santa nostalgia with a modern EV. Stop copying boring brand ads. Watch what normal creators share in pop culture and adapt the format for your business page today.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Mercedes-Benz%20and%20Coke%20teamed%20up%20to%20mix%20vintage%20Santa%20nostalgia%20with%20a%20modern%20EV.%20Stop%20copying%20boring%20brand%20ads.%20Watch%20what%20normal%20creators%20share%20in%20pop%20culture%20and%20adapt%20the%20format%20for%20your%20business%20page%20today.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-16T03:59:17.253Z",
     "dryRun": false,
     "pillarId": "trending-reels-formats",
