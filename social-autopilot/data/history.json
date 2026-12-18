@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-18T03:59:28.443Z",
+    "dryRun": false,
+    "pillarId": "channel-decode",
+    "pillarLabel": "Channel Decode of the Week",
+    "trend": {
+      "title": "Channel Decode: @financewithsharan (Fast-Rising Indian Creator)",
+      "url": "https://www.instagram.com/financewithsharan/",
+      "source": "Top Instagram Channels Roster",
+      "angle": "How @financewithsharan used fast comedy skits to turn dry money topics into shareable viral Reels."
+    },
+    "content": {
+      "linkedinPost": "@financewithsharan built a massive audience on Instagram by making boring money topics genuinely funny.\n\nMost finance pages post dry charts and lecture you like a bank manager. He turned personal finance into daily entertainment.\n\nHere is the 3-part growth playbook behind the channel:\n→ Hook in the first 3 seconds:\nHe jumps straight into a relatable money fight or common blunder using bold on-screen text and high energy before mentioning a single financial term.\n→ Repeatable content format:\nFast two-character skits where one character makes an everyday money mistake and the other steps in with the smart fix.\n→ Unique positioning:\nHe does not act like a serious corporate advisor in a suit. He acts like a witty friend saving you from losing cash.\n\nThe takeaway for business pages:\nPeople rarely share dry lectures. They share videos that make them laugh while learning something useful. Take the top mistake your customers make every week and turn it into a simple 30-second skit.",
+      "xPost": "@financewithsharan won Instagram by turning dry finance into funny skits.\n\nThe playbook:\n→ Hook: Jump straight into a relatable mistake\n→ Format: 2-character skits showing the fix\n→ Positioning: The witty friend, not a banker\n\nPeople share what makes them smile while learning.",
+      "modelUsed": "gemini-3.8-flash"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=%40financewithsharan%20won%20Instagram%20by%20turning%20dry%20finance%20into%20funny%20skits.%0A%0AThe%20playbook%3A%0A%E2%86%92%20Hook%3A%20Jump%20straight%20into%20a%20relatable%20mistake%0A%E2%86%92%20Format%3A%202-character%20skits%20showing%20the%20fix%0A%E2%86%92%20Positioning%3A%20The%20witty%20friend%2C%20not%20a%20banker%0A%0APeople%20share%20what%20makes%20them%20smile%20while%20learning.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-17T03:59:38.156Z",
     "dryRun": false,
     "pillarId": "non-business-inspo",
