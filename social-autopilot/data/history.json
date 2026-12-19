@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-19T03:59:33.423Z",
+    "dryRun": false,
+    "pillarId": "organic-growth-positioning",
+    "pillarLabel": "Organic Growth & Online Positioning",
+    "trend": {
+      "title": "How to Develop a Signature Instagram Reels Style That Gets Shared",
+      "url": "https://www.socialmediaexaminer.com/how-to-develop-a-signature-instagram-reels-style-that-gets-shared/",
+      "source": "socialmediaexaminer.com",
+      "angle": "Why building a signature Instagram Reels series turns one-time viewers into followers faster than posting random one-off videos."
+    },
+    "content": {
+      "linkedinPost": "Instagram creators keep posting random videos every day and wonder why nobody hits Follow.\n\nWhen someone lands on your profile after watching one Reel, they need to know what they get if they stick around.\n\nSocial Media Examiner broke down why top creators build signature series instead of one-off videos: algorithms and viewers reward recognizable formats that get shared.\n\nWhen you repeat a signature style, viewers instantly recognize your videos in their feed and hit Follow because they want the next part.\n\nHere are 3 steps to build a signature Reels series that actually converts viewers into followers:\n→ Pick one repeatable visual hook: Keep your opening framing, font style, or camera angle identical so people know it is your video in 1 second.\n→ Solve one tiny problem per video: Make each Reel focused on one clear tip or relatable situation, instead of cramming three ideas into 30 seconds.\n→ Brand the series with a simple name: Give your series a clear title so new viewers binge your previous videos and hit Follow.\n\nOne viral video gives you a temporary view spike, but a clear signature format builds long-term followers.",
+      "xPost": "Instagram creators keep posting random videos and wonder why nobody hits Follow.\n\nViewers do not follow for one lucky Reel. They follow when you have a clear, recognizable series they want to see again.\n\nStop chasing random trends. Build one signature format.",
+      "modelUsed": "gemini-3.8-flash"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Instagram%20creators%20keep%20posting%20random%20videos%20and%20wonder%20why%20nobody%20hits%20Follow.%0A%0AViewers%20do%20not%20follow%20for%20one%20lucky%20Reel.%20They%20follow%20when%20you%20have%20a%20clear%2C%20recognizable%20series%20they%20want%20to%20see%20again.%0A%0AStop%20chasing%20random%20trends.%20Build%20one%20signature%20format.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-18T03:59:28.443Z",
     "dryRun": false,
     "pillarId": "channel-decode",
