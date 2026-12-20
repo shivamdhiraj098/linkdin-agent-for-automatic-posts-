@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-20T03:59:45.512Z",
+    "dryRun": false,
+    "pillarId": "weekly-social-recap",
+    "pillarLabel": "Weekly Social Media Update",
+    "trend": {
+      "title": "X Money is now available to all US users",
+      "url": "https://www.socialmediatoday.com/news/x-money-is-now-available-to-all-us-users/886271/",
+      "source": "socialmediatoday.com",
+      "angle": "Recapping top social media updates from this week including X Money, Target holiday ads, and Snapchat AI camera features."
+    },
+    "content": {
+      "linkedinPost": "X Money just launched for all U.S. users with a 6 percent interest rate and cash back rewards.\n\nHere are 3 big social media updates you need to know this week:\n→ X Money: The platform is pushing hard into digital payments and banking features for everyday users.\n→ Target holiday ads: The brand used comedian Pat Regan as a last-minute gift counselor to win procrastinating shoppers.\n→ Snapchat AI feature: The app added an optional tool to scan device camera rolls for better ad targeting.\n\nTry this on Monday morning:\n→ Test a humorous, relatable character format in your business Reels to target last-minute customer stress.",
+      "xPost": "X Money just launched for all U.S. users with a 6% interest rate. Plus, Target nailed holiday ads using humor for last-minute shoppers, and Snapchat added camera roll AI scanning. Catch up on this week's top social updates before Monday.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=X%20Money%20just%20launched%20for%20all%20U.S.%20users%20with%20a%206%25%20interest%20rate.%20Plus%2C%20Target%20nailed%20holiday%20ads%20using%20humor%20for%20last-minute%20shoppers%2C%20and%20Snapchat%20added%20camera%20roll%20AI%20scanning.%20Catch%20up%20on%20this%20week's%20top%20social%20updates%20before%20Monday.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-19T03:59:33.423Z",
     "dryRun": false,
     "pillarId": "organic-growth-positioning",
