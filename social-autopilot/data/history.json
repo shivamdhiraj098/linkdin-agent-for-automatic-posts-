@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-21T03:59:42.320Z",
+    "dryRun": false,
+    "pillarId": "big-brand-ig-campaign",
+    "pillarLabel": "Big Brand Instagram Campaign",
+    "trend": {
+      "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+      "url": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/",
+      "source": "marketingdive.com",
+      "angle": "Target targeted last-minute holiday shoppers with a humorous advisory campaign featuring comedian Pat Regan."
+    },
+    "content": {
+      "linkedinPost": "Target launched a holiday advisory campaign starring comedian Pat Regan to reach last-minute shoppers.\n\nThe 30-second spots feature a guidance counselor helping procrastinators find quick gifts for friends and family.\n\nHere is why this campaign worked so well for social media:\n→ It taps into an extremely relatable holiday stress point right before Christmas.\n→ Using a known comedy writer keeps the tone entertaining instead of sounding like a standard ad.\n→ It feels like native comedy content rather than a hard sell.\n\nHow small businesses can copy this:\n→ Film a short, humorous Q and A video addressing last-minute buyer panic for your own products.\n\nTarget",
+      "xPost": "Target is winning holiday social media by using comedian Pat Regan as a gift guidance counselor for last-minute shoppers. Small brands can copy this by making funny videos addressing real customer panic right before a deadline.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Target%20is%20winning%20holiday%20social%20media%20by%20using%20comedian%20Pat%20Regan%20as%20a%20gift%20guidance%20counselor%20for%20last-minute%20shoppers.%20Small%20brands%20can%20copy%20this%20by%20making%20funny%20videos%20addressing%20real%20customer%20panic%20right%20before%20a%20deadline.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-20T03:59:45.512Z",
     "dryRun": false,
     "pillarId": "weekly-social-recap",
