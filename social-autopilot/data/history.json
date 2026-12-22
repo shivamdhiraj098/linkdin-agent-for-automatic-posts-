@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-22T04:00:08.790Z",
+    "dryRun": false,
+    "pillarId": "unconventional-brand-growth",
+    "pillarLabel": "Unconventional Brand Growth",
+    "trend": {
+      "title": "Sam’s Club rolls out new ad options as e-commerce surges",
+      "url": "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
+      "source": "marketingdive.com",
+      "angle": "Decoding how Sam's Club used in-store product demo formats combined with Meta offsite retargeting to drive a 30% jump in e-commerce sales."
+    },
+    "content": {
+      "linkedinPost": "Sam's Club boosted e-commerce sales by 30 percent by turning free in-store food samples into online retargeting ads on Instagram.\n\nMost brands keep online ads and physical stores completely separate. Here is what Sam's Club did instead:\n→ Used five new in-store display formats like chilled cases and trial carts\n→ Connected physical product discovery to website searches\n→ Ran offsite Meta retargeting ads for members who tried items\n\nStop treating your physical presence and social media as two different worlds. Connect what people touch in real life to what they see on their feeds.",
+      "xPost": "Sam's Club grew e-commerce sales 30% by linking in-store product samples to Instagram retargeting ads. Connect your real-world customer touchpoints directly to your social feed.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Sam's%20Club%20grew%20e-commerce%20sales%2030%25%20by%20linking%20in-store%20product%20samples%20to%20Instagram%20retargeting%20ads.%20Connect%20your%20real-world%20customer%20touchpoints%20directly%20to%20your%20social%20feed.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-21T03:59:42.320Z",
     "dryRun": false,
     "pillarId": "big-brand-ig-campaign",
