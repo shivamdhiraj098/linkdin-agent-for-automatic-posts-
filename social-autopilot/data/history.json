@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-23T03:59:58.438Z",
+    "dryRun": false,
+    "pillarId": "trending-reels-formats",
+    "pillarLabel": "Trending Reels / Shorts Formats",
+    "trend": {
+      "title": "Do Links Hurt Your Reach on LinkedIn? We Analyzed 3M+ Posts to Find Out",
+      "url": "https://buffer.com/resources/data-linkedin-links/",
+      "source": "buffer.com",
+      "angle": "Buffer analyzed 3 million posts and found that putting links directly in LinkedIn posts does not hurt reach."
+    },
+    "content": {
+      "linkedinPost": "Buffer analyzed over 3 million LinkedIn posts and found something surprising about external links.\n\nFor years, people told you to put links in the comments so the algorithm does not punish your post.\n\nHere is what their data actually showed:\n→ Posts with links did just as well as posts without links.\n→ Readers hate digging through comments for the URL you promised.\n→ Keeping the link in the post gives a better user experience.\n\nStop hiding your links in the comments section.\n\nPut them right at the end of your post after you share the value.",
+      "xPost": "Buffer analyzed 3M+ LinkedIn posts and found that putting links directly in your post does not hurt reach. Stop hiding URLs in the comments and put them cleanly at the end.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Buffer%20analyzed%203M%2B%20LinkedIn%20posts%20and%20found%20that%20putting%20links%20directly%20in%20your%20post%20does%20not%20hurt%20reach.%20Stop%20hiding%20URLs%20in%20the%20comments%20and%20put%20them%20cleanly%20at%20the%20end.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-22T04:00:08.790Z",
     "dryRun": false,
     "pillarId": "unconventional-brand-growth",
