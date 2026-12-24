@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-24T03:59:53.078Z",
+    "dryRun": false,
+    "pillarId": "non-business-inspo",
+    "pillarLabel": "Steal From Non-Business Content",
+    "trend": {
+      "title": "Why Is Everyone Making Fun Of The YouTuber Saberspark?",
+      "url": "https://knowyourmeme.com/videos/441743-ai-saberspark-raised-fist",
+      "source": "knowyourmeme.com",
+      "angle": "Turning viral pop-culture memes into relatable business content formats."
+    },
+    "content": {
+      "linkedinPost": "Most business pages only copy other business pages. That is why their Reels feel boring.\n\nIn December 2026, the animation YouTuber Saberspark became a viral sensation thanks to a bizarre AI-generated pose and a random soundbite of him saying 'New cartoon crush unlocked'. People loved it because it was weird, authentic, and fun.\n\nBusiness pages can use this 'random obsession' format to stop looking like corporate ads:\n→ Local café: Show a customer reacting to a new drink with 'New caffeine crush unlocked' using the same audio style.\n→ Service agency: Film a team member discovering a new software tool with 'New productivity tool unlocked' as the hook.\n→ Personal brand: Share a book or habit you found this week with 'New growth hack unlocked' on screen.\n\nStop staring at your competitors. Watch what normal people are sharing, then adapt the format to your own brand.",
+      "xPost": "Stop copying boring business pages. Look at the Saberspark meme. It used a simple hook: 'New [x] unlocked'.\n\nAdapt it for your brand:\n- 'New product unlocked'\n- 'New strategy unlocked'\n- 'New workflow unlocked'\n\nStop being a corporate robot. Start being a creator.",
+      "modelUsed": "gemini-3.1-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Stop%20copying%20boring%20business%20pages.%20Look%20at%20the%20Saberspark%20meme.%20It%20used%20a%20simple%20hook%3A%20'New%20%5Bx%5D%20unlocked'.%0A%0AAdapt%20it%20for%20your%20brand%3A%0A-%20'New%20product%20unlocked'%0A-%20'New%20strategy%20unlocked'%0A-%20'New%20workflow%20unlocked'%0A%0AStop%20being%20a%20corporate%20robot.%20Start%20being%20a%20creator.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-23T03:59:58.438Z",
     "dryRun": false,
     "pillarId": "trending-reels-formats",
