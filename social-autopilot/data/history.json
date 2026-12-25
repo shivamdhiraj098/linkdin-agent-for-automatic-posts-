@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-25T03:59:40.256Z",
+    "dryRun": false,
+    "pillarId": "channel-decode",
+    "pillarLabel": "Channel Decode of the Week",
+    "trend": {
+      "title": "Channel Decode: @nothing (Fast-Rising Tech Challenger Brand)",
+      "url": "https://www.instagram.com/nothing/",
+      "source": "Top Instagram Channels Roster",
+      "angle": "Decoding how tech challenger Nothing built fast organic growth on Instagram through founder behind-the-scenes content and honest design breakdowns."
+    },
+    "content": {
+      "linkedinPost": "@nothing beat legacy tech giants on social media without massive ad spend by showing how products are actually built.\n\nHere is how their Instagram growth playbook works:\n→ Their hook: Fast on-screen text in the first 3 seconds showing raw product design sketches or behind-the-scenes engineering.\n→ Their format: Honest design breakdowns and hype-building community clips instead of polished corporate commercials.\n→ Their positioning: Looking like an open-source creator community rather than a distant phone corporation.\n\nHere is one practical lesson any business page can steal this week:\n\nStop posting stock photos and polished ads. Show the messy prototype, the design flaws you fixed, or how your product is made in real life.\n\nPeople connect with honest creators, not corporate logos.",
+      "xPost": "@nothing won organic social reach by trading boring ads for behind-the-scenes design videos. Stop posting corporate stock photos. Show how your product is actually made in real life to build instant trust with your followers.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=%40nothing%20won%20organic%20social%20reach%20by%20trading%20boring%20ads%20for%20behind-the-scenes%20design%20videos.%20Stop%20posting%20corporate%20stock%20photos.%20Show%20how%20your%20product%20is%20actually%20made%20in%20real%20life%20to%20build%20instant%20trust%20with%20your%20followers.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-24T03:59:53.078Z",
     "dryRun": false,
     "pillarId": "non-business-inspo",
