@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-26T03:59:33.988Z",
+    "dryRun": false,
+    "pillarId": "organic-growth-positioning",
+    "pillarLabel": "Organic Growth & Online Positioning",
+    "trend": {
+      "title": "The New LinkedIn: Getting Seen, Building Trust, and Turning Attention Into Business",
+      "url": "https://www.socialmediaexaminer.com/the-new-linkedin-getting-seen-building-trust-and-turning-attention-into-business/",
+      "source": "socialmediaexaminer.com",
+      "angle": "How to get verified on LinkedIn and stand out with trust in the new feed."
+    },
+    "content": {
+      "linkedinPost": "LinkedIn verification badges and feed changes mean getting seen is harder if your page lacks clear positioning.\n\nMost creators post random tips and wonder why new visitors do not click follow.\n\nHere is a simple 3-step playbook to fix your LinkedIn presence:\n→ State your exact niche in your headline so people know what you teach in 5 seconds.\n→ Share raw behind-the-scenes failures instead of polished corporate posts.\n→ End every update with one clear takeaway that managers can copy today.\n\nClear positioning beats random posting every single time.",
+      "xPost": "LinkedIn verification and feed updates mean clear positioning is everything. State your niche in your headline, share real insights, and stop posting random corporate fluff.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=LinkedIn%20verification%20and%20feed%20updates%20mean%20clear%20positioning%20is%20everything.%20State%20your%20niche%20in%20your%20headline%2C%20share%20real%20insights%2C%20and%20stop%20posting%20random%20corporate%20fluff.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-25T03:59:40.256Z",
     "dryRun": false,
     "pillarId": "channel-decode",
