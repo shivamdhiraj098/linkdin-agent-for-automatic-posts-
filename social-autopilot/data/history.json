@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-27T03:59:26.355Z",
+    "dryRun": false,
+    "pillarId": "weekly-social-recap",
+    "pillarLabel": "Weekly Social Media Update",
+    "trend": {
+      "title": "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”",
+      "url": "https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/",
+      "source": "tubefilter.com",
+      "angle": "YouTube updated how it counts video views, causing a major gap between public view counts and real engaged views."
+    },
+    "content": {
+      "linkedinPost": "YouTube changed how it counts public views, and marketing data shows actual engaged views are about 60 percent lower.\n\nHere are 3 major social media updates you need to know this week:\n→ YouTube public view counts: The platform now counts views from the very first frame, which inflates public numbers while actual watch time stays lower.\n→ Google AI summaries: Google confirmed that referral traffic from search results is dropping as AI answer engines summarize page content directly on the results page.\n→ Meta ad conversion tracking: Meta added a new setting in Events Manager that matches customer response events over a 90-day browser cookie window.\n\nTry this on Monday morning for your brand:\nReview your YouTube or video analytics based on actual watch time and retention graphs instead of relying only on top-line public view numbers.",
+      "xPost": "YouTube changed its view counting to the first frame, but data shows real engaged views are still about 60 percent lower. Here is what content teams need to know this week.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=YouTube%20changed%20its%20view%20counting%20to%20the%20first%20frame%2C%20but%20data%20shows%20real%20engaged%20views%20are%20still%20about%2060%20percent%20lower.%20Here%20is%20what%20content%20teams%20need%20to%20know%20this%20week.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-26T03:59:33.988Z",
     "dryRun": false,
     "pillarId": "organic-growth-positioning",
