@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-28T03:59:46.731Z",
+    "dryRun": false,
+    "pillarId": "big-brand-ig-campaign",
+    "pillarLabel": "Big Brand Instagram Campaign",
+    "trend": {
+      "title": "Diet Coke turns fans’ Instagram posts into outdoor advertising - Indian Television Dot Com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX1pqdmRUYWItZlhCcXB3X2IyT1pPeWNkU3FZN09IT1V1UEtpaXRreGN3VW92UDdHVXI2clpZaFlseTN5QVl2VnNyM2VkMnlETlNSRDBVMTd0REtMdGVJUlV2MDlwcEJKSnVUZjUwODhnREhrNldpc0xudUJ3VnZtS2lwajZQd0FlYnZGZ2ZfMktUSmlpTHpYMkc5UQ?oc=5",
+      "source": "Google News (Instagram brand campaign India)",
+      "angle": "Diet Coke turns user-generated Instagram content into real-world outdoor ads, showing brands how to celebrate customers instead of running traditional commercials."
+    },
+    "content": {
+      "linkedinPost": "Diet Coke turned real customer posts on Instagram into massive outdoor billboards across cities.\n\nInstead of shooting expensive studio ads, the brand featured everyday people enjoying their drink right on billboards.\n\nHere is why this social strategy worked so well:\n→ It gave fans instant fame, making them share the billboard photos back on social media.\n→ It built high trust because real users replaced paid celebrity models.\n→ It generated massive organic reach without needing a complicated campaign setup.\n\nHow your small brand can copy this idea on a low budget:\n→ Run a simple weekend challenge asking customers to post a photo using your product with a specific hashtag. Pick the best three photos and feature them as your pinned Instagram posts or website header.\n\nStop spending thousands on stock photos. Let your best customers become your main marketing team.",
+      "xPost": "Diet Coke turned real customer Instagram posts into outdoor billboards. Instead of paid models, they featured everyday fans. Small brand idea: Ask customers to tag you in product photos, then feature the best ones on your page to drive instant trust and organic reach.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Diet%20Coke%20turned%20real%20customer%20Instagram%20posts%20into%20outdoor%20billboards.%20Instead%20of%20paid%20models%2C%20they%20featured%20everyday%20fans.%20Small%20brand%20idea%3A%20Ask%20customers%20to%20tag%20you%20in%20product%20photos%2C%20then%20feature%20the%20best%20ones%20on%20your%20page%20to%20drive%20instant%20trust%20and%20organic%20reach.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-27T03:59:26.355Z",
     "dryRun": false,
     "pillarId": "weekly-social-recap",
