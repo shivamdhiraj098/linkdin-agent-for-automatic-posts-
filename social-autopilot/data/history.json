@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-29T03:59:48.714Z",
+    "dryRun": false,
+    "pillarId": "unconventional-brand-growth",
+    "pillarLabel": "Unconventional Brand Growth",
+    "trend": {
+      "title": "Crumbl’s new CMO on using the holidays to jump-start a turnaround",
+      "url": "https://www.marketingdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886331/",
+      "source": "marketingdive.com",
+      "angle": "How Crumbl used weekly menu drops and camera-friendly packaging to fuel massive organic social media growth."
+    },
+    "content": {
+      "linkedinPost": "Crumbl grew to over 1,000 stores by turning a simple cookie box into a weekly social media event.\n\nMost food brands post nice photos and hope people visit.\n\nCrumbl did something completely different on Instagram and TikTok.\n\nEvery Sunday night, they drop a quick video revealing new flavors for the week. Once the week ends, those flavors are gone.\n\nThis simple move turned their menu into an unboxing trend that normal people post for free.\n\nHere is what any brand page can steal from this playbook:\n→ Build a weekly content ritual\nPick one set day every week to reveal a tip, a new product, or a behind-the-scenes look. When followers know the schedule, they check your page without you having to run ads.\n→ Design for the camera\nCrumbl made their long pink box fit perfectly in vertical video. When your packaging looks fun to open, customers do the marketing for you.\n→ Give people a reason to talk right now\nLimited weekly items give creators a reason to review your product immediately before it disappears.\n\nYou do not need big ad budgets to build hype. You just need a repeatable ritual that gives people a reason to show up every week.",
+      "xPost": "Crumbl grew to 1,000+ stores by turning cookies into a weekly social media ritual.\n\nEvery Sunday, they reveal new limited flavors. People rush to film reviews before they vanish.\n\nBuild a weekly content routine that gives followers a reason to check your page without ads.",
+      "modelUsed": "gemini-3.8-flash"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Crumbl%20grew%20to%201%2C000%2B%20stores%20by%20turning%20cookies%20into%20a%20weekly%20social%20media%20ritual.%0A%0AEvery%20Sunday%2C%20they%20reveal%20new%20limited%20flavors.%20People%20rush%20to%20film%20reviews%20before%20they%20vanish.%0A%0ABuild%20a%20weekly%20content%20routine%20that%20gives%20followers%20a%20reason%20to%20check%20your%20page%20without%20ads.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-28T03:59:46.731Z",
     "dryRun": false,
     "pillarId": "big-brand-ig-campaign",
