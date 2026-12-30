@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-30T03:59:55.559Z",
+    "dryRun": false,
+    "pillarId": "trending-reels-formats",
+    "pillarLabel": "Trending Reels / Shorts Formats",
+    "trend": {
+      "title": "Sweetgreen steps up customization with celeb-backed marketing",
+      "url": "https://www.marketingdive.com/news/sweetgreen-steps-up-customization-with-celeb-backed-marketing/886291/",
+      "source": "marketingdive.com",
+      "angle": "How Sweetgreen used custom user orders and celebrity shoutouts in a new social campaign to drive engagement."
+    },
+    "content": {
+      "linkedinPost": "Sweetgreen just launched a custom menu campaign backed by pop star Tinashe and stylist Law Roach to drive massive app engagement.\n\nHere is why this social strategy works so well right now:\n→ It takes a real consumer behavior (67 percent of orders are customized) and turns it into content\n→ It lets fans share their exact orders via a custom link or social channel\n→ It combines everyday relatable meals with big cultural names\n\nStop posting generic product photos on your business page.\n\nBuild content around what your customers actually mix and match.\n\nGive people a simple link to share their favorite choices with friends.",
+      "xPost": "Sweetgreen just partnered with Tinashe and Law Roach for a new custom menu campaign. It turns everyday customer orders into shareable social content. Stop posting boring product ads and start letting your community share their exact choices.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=Sweetgreen%20just%20partnered%20with%20Tinashe%20and%20Law%20Roach%20for%20a%20new%20custom%20menu%20campaign.%20It%20turns%20everyday%20customer%20orders%20into%20shareable%20social%20content.%20Stop%20posting%20boring%20product%20ads%20and%20start%20letting%20your%20community%20share%20their%20exact%20choices.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-29T03:59:48.714Z",
     "dryRun": false,
     "pillarId": "unconventional-brand-growth",
