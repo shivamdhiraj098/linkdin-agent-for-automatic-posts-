@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-31T03:59:22.422Z",
+    "dryRun": false,
+    "pillarId": "non-business-inspo",
+    "pillarLabel": "Steal From Non-Business Content",
+    "trend": {
+      "title": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/27/2026",
+      "url": "https://www.tubefilter.com/2026/12/30/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-27-2026/",
+      "source": "tubefilter.com",
+      "angle": "How business pages can adapt GothamChess viral YouTube strategy for organic reach."
+    },
+    "content": {
+      "linkedinPost": "GothamChess crossed 10 million subscribers on YouTube by breaking down complex games into simple, fast-paced stories.\n\nMost business pages only copy boring corporate ads. That is why their Reels feel flat and get zero views.\n\nHere are 3 ways your business page can steal this strategy today:\n→ Service agency: Break down a client mistake step-by-step like a chess match.\n→ SaaS brand: Show a live teardown of how users get stuck on your software.\n→ Local store: Film a quick walkthrough of how you solved a daily customer problem.\n\nStop copying corporate slides. Teach like a creator.",
+      "xPost": "GothamChess hit 10M subs on YouTube by breaking down complex topics into simple stories. Stop posting boring corporate ads. Break down your daily customer problems step-by-step like a creator to grow your page.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=GothamChess%20hit%2010M%20subs%20on%20YouTube%20by%20breaking%20down%20complex%20topics%20into%20simple%20stories.%20Stop%20posting%20boring%20corporate%20ads.%20Break%20down%20your%20daily%20customer%20problems%20step-by-step%20like%20a%20creator%20to%20grow%20your%20page.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-30T03:59:55.559Z",
     "dryRun": false,
     "pillarId": "trending-reels-formats",
