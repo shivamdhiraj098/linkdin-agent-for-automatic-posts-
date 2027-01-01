@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2027-01-01T03:59:20.707Z",
+    "dryRun": false,
+    "pillarId": "channel-decode",
+    "pillarLabel": "Channel Decode of the Week",
+    "trend": {
+      "title": "Channel Decode: @blinkit (Indian Quick-Commerce Brand)",
+      "url": "https://www.instagram.com/blinkit/",
+      "source": "Top Instagram Channels Roster",
+      "angle": "Decoding how Blinkit wins on Instagram with quick-commerce humor and instant local timing."
+    },
+    "content": {
+      "linkedinPost": "@blinkit treats Instagram like a meme page instead of a grocery store app, and it is why their organic reach keeps growing.\n\nHere is their simple social playbook:\n→ Their hook: Uses hyper-local Indian timing and cultural inside jokes in the first two seconds.\n→ Their repeatable format: Repurposes clever one-line digital billboards into relatable short Reels.\n→ Their positioning: Stands out by acting like a funny friend rather than a corporate brand.\n\nHow your business page can copy this:\nStop posting boring product catalogs. Find one funny daily habit your customers share and turn it into a simple Reel today.",
+      "xPost": "@blinkit wins on Instagram by acting like a meme page instead of a delivery app. They use hyper-local jokes and clever billboards instead of boring product ads. Stop posting catalogs and start sharing content your customers actually relate to.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=%40blinkit%20wins%20on%20Instagram%20by%20acting%20like%20a%20meme%20page%20instead%20of%20a%20delivery%20app.%20They%20use%20hyper-local%20jokes%20and%20clever%20billboards%20instead%20of%20boring%20product%20ads.%20Stop%20posting%20catalogs%20and%20start%20sharing%20content%20your%20customers%20actually%20relate%20to.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2026-12-31T03:59:22.422Z",
     "dryRun": false,
     "pillarId": "non-business-inspo",
