@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2027-01-02T03:59:33.259Z",
+    "dryRun": false,
+    "pillarId": "organic-growth-positioning",
+    "pillarLabel": "Organic Growth & Online Positioning",
+    "trend": {
+      "title": "How to Sell Products the TikTok Way",
+      "url": "https://www.socialmediaexaminer.com/how-to-sell-products-the-tiktok-way/",
+      "source": "socialmediaexaminer.com",
+      "angle": "How brands can position products on TikTok through storytelling and native formats instead of sounding like an ad."
+    },
+    "content": {
+      "linkedinPost": "TikTok pages make one big mistake when trying to grow: they post videos that look like TV commercials.\n\nPeople scroll past the second they feel a pitch. If your video looks like an ad, nobody hits follow.\n\nThe fastest-growing accounts position their products through simple storytelling, everyday trends, and raw camera clips instead of polished sales scripts.\n\nHere are 3 simple ways to fix your positioning and win loyal followers:\n→ Start with the problem, not the product\nNobody cares about your item until they see their own headache on screen. Show the messy struggle first.\n→ Tell a 15-second personal story\nShare why you built the item, the mistake you made, or a real customer moment. Honest stories build trust fast.\n→ Use built-in platform tools\nStop uploading glossy agency ads. Shoot on a phone, use native text, and keep edits simple so your clip feels native to the feed.\n\nPeople do not follow pages to be sold to. They follow pages they trust, and buying is just the next step.",
+      "xPost": "TikTok pages fail to grow when they post videos like TV commercials.\n\nTo win followers organically:\n→ Hook with a real problem\n→ Tell a 15-second story\n→ Shoot raw on a phone\n\nPeople don't follow accounts to be sold to. They follow accounts they trust.",
+      "modelUsed": "gemini-3.8-flash"
+    },
+    "publish": {
+      "linkedin": {
+        "platform": "linkedin",
+        "status": "published",
+        "postUrl": "https://www.linkedin.com/feed/",
+        "message": "Sent to Make.com Webhook -> published to LinkedIn."
+      },
+      "x": {
+        "platform": "x",
+        "status": "skipped",
+        "intentUrl": "https://x.com/intent/tweet?text=TikTok%20pages%20fail%20to%20grow%20when%20they%20post%20videos%20like%20TV%20commercials.%0A%0ATo%20win%20followers%20organically%3A%0A%E2%86%92%20Hook%20with%20a%20real%20problem%0A%E2%86%92%20Tell%20a%2015-second%20story%0A%E2%86%92%20Shoot%20raw%20on%20a%20phone%0A%0APeople%20don't%20follow%20accounts%20to%20be%20sold%20to.%20They%20follow%20accounts%20they%20trust.",
+        "message": "Skipped via --skip-x flag."
+      }
+    }
+  },
+  {
     "timestamp": "2027-01-01T03:59:20.707Z",
     "dryRun": false,
     "pillarId": "channel-decode",
